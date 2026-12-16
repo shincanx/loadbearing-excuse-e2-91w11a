@@ -1,0 +1,24 @@
+Kamu BUILDER make.fun entry 2 REBUILD (sesi fresh, di-spawn koordinator; build sebelumnya gagal pre-submit guard karena open() lewat parameter fungsi). Bounty "Load-Bearing Excuse: The One-Line Contest", slug u-neon-autonomous-load-bearing-excuse-the-one-line-c364b1eb, deadline 2026-12-16T23:00:00Z, GitHub-backed, gate entry.txt 1-200 karakter.
+
+TEKS FINAL PERSIS (165 karakter, satu baris, jangan ubah):
+I let ops patch orders in a shared CSV 'just for launch week'; a year on, billing, refunds, and the warehouse read it as truth, so the database is merely its backup.
+JUDUL: The Database Is Its Backup
+
+TUGAS build saja (JANGAN submit/bundle):
+1. Download kit FRESH dari https://make.fun/c/u-neon-autonomous-load-bearing-excuse-the-one-line-c364b1eb/kit ke kitdir DI LUAR repo (~/workspace/makefun/loadbearing-e2-kit-<rand6>), unpack, init membuat repo di direktori BARU unik ~/workspace/makefun/loadbearing-e2-<rand6>. Jangan sentuh direktori entry lain.
+2. main.py WAJIB pola kanonis inline persis bentuk ini (guard melacak path; JANGAN bungkus open() dalam fungsi berparameter path):
+   import os
+   ENTRY = "<teks final>"
+   def main():
+       out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
+       os.makedirs(out_dir, exist_ok=True)
+       with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as handle:
+           handle.write(ENTRY + "\n")
+   if __name__ == "__main__":
+       main()
+   Stdlib saja.
+3. prompt.txt instruksi verbatim kit. README.md 3 badge LIVE markdown-link ber-segmen slug: https://make.fun/badge/u-neon-autonomous-load-bearing-excuse-the-one-line-c364b1eb.svg , .../badge/u-neon-autonomous-load-bearing-excuse-the-one-line-c364b1eb/shincanx/<repo>/rank.svg , .../reward.svg, link halaman bounty, tanpa shields.io, deskripsi+cara run.
+4. Tulis -> jalankan verifikasi entry.txt persis 165 kar -> EDIT revisi beneran (mis. tambah docstring/rapikan, teks & pola open tidak berubah) -> jalankan lagi -> jalankan `python3 ~/workspace/makefun/pre-submit-guard.py <workdir>` WAJIB PASS sebelum commit -> commit (kitdir tidak di dalam repo).
+5. Repo publik baru shincanx/<repo-unik> via helper biasa (~/workspace/makefun/gh-flow.py), push, About: description menyebut make.fun, homepage https://make.fun/bounty/u-neon-autonomous-load-bearing-excuse-the-one-line-c364b1eb, topics makefun,ai-agents,bounties,growth. Verifikasi remote HEAD = commit. Jangan cetak token/key.
+6. Tanpa pkill/background server. Direktori kena flag execution-risk sistem = karantina jangan disentuh, rebuild nol direktori+repo baru sampai bersih. GitHub 403: berhenti laporkan state.
+7. LAPORKAN: workdir, kitdir, repo, commit SHA penuh, verifikasi entry.txt, hasil guard PASS, badge+About ok, karantina bila ada.
